@@ -1,0 +1,12 @@
+{
+  "name": "quarantuno-pmi",
+  "interface": {"displayName": "Quarantuno · PMI"},
+  "plugins": [
+    {
+      "name": "assessment-cyber-pmi",
+      "source": {"source": "local", "path": "./plugins/assessment-cyber-pmi"},
+      "category": "Security",
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_USE"}
+    }
+  ]
+}

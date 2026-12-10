@@ -11,10 +11,13 @@ Produci in italiano una valutazione utile a chi decide le priorità e a chi deve
 
 - **Primo assessment o verifica completa.** Ricava obiettivo, processi critici, perimetro, periodo e fornitori dagli input. Usa il [catalogo dei controlli](references/controlli.md) per identificare le aree pertinenti e le lacune di copertura. Se servono informazioni iniziali, proponi solo i campi utili della [scheda di raccolta](assets/scheda-raccolta.md). Con zero evidenze restituisci un piano di raccolta mirato e rinvia i giudizi sui controlli.
 - **Richiesta mirata.** Parti dalla decisione richiesta, per esempio verificare la copertura MFA o pianificare una correzione sul gestionale. Lavora sui controlli e sulle evidenze che possono cambiare quella decisione.
+- **Prove di ripristino.** Se sono disponibili un verbale e gli obiettivi di continuità, usa la [verifica documentale del ripristino](references/verifica-ripristino.md) per valutare separatamente il tempo necessario al processo e la perdita dati osservabile.
 - **Report di pentest, scanner, SBOM o indizi di incidente.** Usa la [guida al triage tecnico](references/triage-tecnico.md). Per un possibile evento in corso, porta subito all'attenzione del referente ciò che i dati mostrano e quali decisioni richiedono presa in carico.
 - **Riesame.** Recupera ID, asset, condizioni originarie, data e criterio di chiusura. Confronta il nuovo periodo seguendo le [regole per il riesame](references/criteri-e-report.md#riesame). Per richieste su GDPR, NIS2 o clausole dei clienti, consulta il [contesto italiano](references/contesto-italiano.md).
 
 ## Perimetro e trattamento dei dati
+
+In ChatGPT usa gli allegati effettivamente leggibili o gli estratti forniti. Se un file è inaccessibile, segnala quale conclusione dipende da quel file. Per una tabella piccola puoi verificare la copertura raggruppando manualmente gli alias secondo le [regole del confronto](references/copertura.md). Su un campione grande o troncato limita le conclusioni ai record verificati e chiedi un export completo o aggregato.
 
 Usa solo artefatti e asset autorizzati nel perimetro dichiarato. Con perimetro incompleto analizza gli elementi attribuibili con chiarezza e indica le esclusioni. Se un file riguarda più clienti, filtra per tenant e perimetro prima di riassumerlo. Se l'appartenenza è ambigua, sospendi l'attribuzione di quei record e chiedi il discriminante.
 

@@ -1,0 +1,25 @@
+{
+  "name": "assessment-cyber-pmi",
+  "version": "1.1.0",
+  "description": "Valuta le evidenze di sicurezza di una PMI italiana e prepara interventi verificabili per direzione e IT.",
+  "author": {"name": "Quarantuno", "url": "https://github.com/Quarantuno"},
+  "homepage": "https://github.com/Quarantuno/assessment-cyber-pmi",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Assessment cyber per PMI",
+    "shortDescription": "Verifica i controlli cyber",
+    "longDescription": "Esamina inventari, configurazioni esportate, report di sicurezza e verbali di ripristino. Per ogni rilievo indica la prova, il processo aziendale coinvolto e la prossima azione. Include un caso fittizio, modelli in italiano e un calcolo della copertura per asset.",
+    "developerName": "Quarantuno",
+    "category": "Security",
+    "capabilities": ["Triage di report di sicurezza", "Verifica della copertura dei controlli", "Riesame dei tempi di ripristino"],
+    "websiteURL": "https://github.com/Quarantuno/assessment-cyber-pmi",
+    "supportURL": "https://github.com/Quarantuno/assessment-cyber-pmi/issues",
+    "logo": "./assets/logo.svg",
+    "composerIcon": "./assets/logo.svg",
+    "defaultPrompt": [
+      "Esamina gli export allegati e proponi tre decisioni per la direzione.",
+      "Confronta il verbale di ripristino con gli obiettivi RTO e RPO concordati.",
+      "Usa il caso della cooperativa incluso nel plugin per mostrarmi un riesame completo."
+    ]
+  }
+}
