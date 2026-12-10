@@ -1,0 +1,4 @@
+interface:
+  display_name: "Assessment cyber per PMI"
+  short_description: "Verifica controlli, priorità e correzioni delle PMI italiane"
+  default_prompt: "Usa $assessment-cyber-pmi per valutare gli export allegati, motivare le priorità per la direzione e indicare al referente IT come verificare le correzioni."
